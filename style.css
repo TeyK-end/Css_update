@@ -1,0 +1,93 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: Arial, sans-serif;
+    background: white;
+    color: black;
+}
+
+/* SKIP LINK */
+.skip-link {
+    position: absolute;
+    top: -40px;
+    left: 0;
+    background: black;
+    color: white;
+    padding: 8px;
+}
+
+.skip-link:focus {
+    top: 0;
+}
+
+/* NAV */
+nav {
+    display: inline-block;
+    width: 80%;
+    background: #333;
+}
+
+nav ul {
+    list-style: none;
+    text-align: center;
+}
+
+nav li {
+    display: inline-block;
+    margin: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+/* nav img */
+nav img {
+    width: 10%;
+}
+
+/* COMMENT li */
+/* li {
+    display: inline;
+} */
+
+/* MAIN */
+main {
+    padding: 20px;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: 40% 40%;
+    justify-content: space-evenly;
+    align-items: center;
+    row-gap: 20px;
+}
+
+/* grid images */
+.grid img {
+    width: 100%;
+}
+
+/* FLEX */
+.flex {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+/* IMAGE STYLE */
+img {
+    border: 3px solid #333;
+    padding: 5px;
+    border-radius: 10px;
+}
